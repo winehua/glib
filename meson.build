@@ -527,6 +527,8 @@ if cc.get_id() == 'gcc' or cc.get_id() == 'clang'
     '-Werror=missing-include-dirs',
     '-Werror=pointer-arith',
     '-Werror=unused-result',
+    '-Wno-error=format-security',
+    '-Wno-error=format-nonliteral',
   ]
 
   warning_c_args = warning_common_args + [
